@@ -17,11 +17,14 @@ Read the transcript with its word times. Write `plan.md`, one row per spoken lin
 - Three layers: a coloured ground, paper in the middle, one hero on top.
 - The hero is a cut-out photo with a white edge of 8 to 14 pixels, cut a bit roughly. The speaker becomes one of these cut-outs, and also appears as a normal clip inside a taped photo or a torn hole.
 - Headlines sit on torn strips: white letters on black, or on red.
+- Cut the speaker out first: make a person matte of the clip, one mask per frame, with a tool on this computer (Apple Vision, or rembg). Look at the hair and hands on a few frames before you go on. Then add the white edge around the mask. The cut-out is black and white with print dots, the normal clip in the taped photo or torn hole keeps its own colour.
+- Keep the midtones in the face. The brightest skin prints at about 85 percent, never paper white, with small dots you can still see in the forehead, nose, cheeks and hands. Only the cut edge is white.
 
 ## 3. The look
 - Ground: mustard yellow (#E3A812), dark green (#1F5A45) or old paper (#E9DFC8). One ground per idea.
 - Type: a tall narrow bold sans for headlines (Anton), an old serif for newspaper text.
 - Photos: black and white with print dots or engraving lines. Old pictures must be free to use. Write each source in `sources.md`.
+- Find the pictures in three free archives: Wikimedia Commons, the Internet Archive and the Library of Congress. Use at least one from each, open the page of every picture and read its licence. Only public domain, CC0 or "no known restrictions".
 - Every torn edge is different. Every scrap has a small soft shadow and sits a few degrees crooked.
 - Newspaper text that can be read must make sense and must not claim anything false.
 

@@ -20,6 +20,16 @@ Find the real start of each word in the sound itself (word lists are often off).
 - **Speaker.** Cut out and inked, big: head about 450 to 600 high. He stands in every panel or in the one beside it, with things in front of him and behind him.
 - **Lettering.** Two sorts. Key words are drawn big, as part of the picture. All other words sit in a cream caption box or a balloon.
 
+## 2b. Cut the speaker out (do this before you draw anything)
+The page used to skip this step. Every panel needs it.
+1. Take the filmed frame at full size and make a mask of the person. Tool used here: Apple Vision person segmentation at its most accurate setting, free and on the Mac. Any tool that gives a clean mask for every frame will do.
+2. Look at the mask on a bright flat colour. Things that touch him join the mask: the head rest of a chair, the table edge, the microphone. Remove dark pixels the tool is unsure of, keep only the largest shape, close small holes.
+3. End the panel above the table edge and the microphone, or put something drawn in front.
+4. Smooth the edge by 2 to 3 pixels. The thick ink outline covers the rest.
+5. Never let the edge of the filmed frame show as a straight cut through his arm. Let the panel border cut him there.
+6. Read the outline of his mouth and eyes from the same frame (here: Apple Vision face landmarks). Inside the mouth each pixel is lip, teeth, tongue or dark, by its own colour. Without this, teeth melt into the skin.
+7. Wide soft shadows beside the nose become dots, never solid ink.
+
 ## 3. The look
 - **Ink:** near black (#14110F). Lines go thin to thick, like a brush. Hair and black clothes are solid black with a few blue lights.
 - **The speaker:** lines come from his own footage, so he keeps his own face. Skin in three natural tones, the change between two tones is made of dots. A thick ink outline runs around him, a cream outline too when he breaks out of a panel.
@@ -40,7 +50,7 @@ Find the real start of each word in the sound itself (word lists are often off).
 ## 5. Fixed rules for every edit
 - 1080x1920, 30 frames per second, same length as the clip. The voice stays untouched and in sync.
 - Keep words and faces out of the top 8%, the bottom 18% and the right 10%, where the app puts its buttons.
-- Every word on screen can be read on a phone. All but the sound words stay at least 0.7 seconds.
+- Every word on screen can be read on a phone. All but the sound words stay at least 0.7 seconds, and a word leaves only after the first word of the next line has landed.
 - Nothing covers the speaker's eyes or mouth. Never redraw or reshape his face or hands.
 - The speaker is never gone for more than 3 seconds.
 - Things arrive ON the word they belong to, at most 2 frames early, never late.
