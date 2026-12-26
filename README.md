@@ -1,6 +1,8 @@
-# Three video editing skills for Claude Code
+# 8 video editing skills for Claude Code
 
-I gave Claude the same 19-second talking clip three times. Each time I gave it a different page of editing instructions. These are the three pages from **I Taught Claude the 3 Most Addictive Editing Styles**.
+I gave Claude the same 19-second talking clip three times. Each time I gave it a different page of editing instructions. Those three edits became **I Taught Claude the 3 Most Addictive Editing Styles**. I also made five bonus edits with the same clip. All eight skills are here.
+
+## The original three
 
 | Try this | What you get |
 | --- | --- |
@@ -8,10 +10,20 @@ I gave Claude the same 19-second talking clip three times. Each time I gave it a
 | [2. Statue edit](statue-edit/SKILL.md) | One big red word behind a black-and-white figure. The word lands as you say it. |
 | [3. Paper documentary](paper-documentary/SKILL.md) | Torn headlines, cut-out photos and marker strokes. The collage moves at 12 fps while your footage plays at 30. |
 
+## Five bonus styles
+
+| Try this | What you get |
+| --- | --- |
+| [4. Terminal](terminal-build/SKILL.md) | The speaker resolves from text into footage while the shirt turns into code. |
+| [5. Blueprint](blueprint/SKILL.md) | One camera travels across a technical drawing. Spoken words become measurements. |
+| [6. Comic book](comic-book/SKILL.md) | The camera jumps from panel to panel. Only the panel you’re reading moves. |
+| [7. Risograph](riso-poster/SKILL.md) | Three inks overlap to form a moving poster, with the speaker inside the lettering. |
+| [8. 3D world](depth-world/SKILL.md) | The camera moves through a miniature set with the speaker and the words inside it. |
+
 ## Try one on your own clip
 
-1. [Download all three skills as a ZIP](https://github.com/midcurvelabs/claude-video-editing-skills/archive/refs/heads/main.zip) and unzip it.
-2. On a Mac, run `mkdir -p ~/.claude/skills` in Terminal. In Finder press **Command + Shift + G** and enter `~/.claude/skills`. Copy the three style folders from inside the unzipped folder into that directory. Keep each `SKILL.md` inside its own folder. If you already have a folder with the same name, back it up first.
+1. [Download all eight skills as a ZIP](https://github.com/midcurvelabs/claude-video-editing-skills/archive/refs/heads/main.zip) and unzip it.
+2. On a Mac, run `mkdir -p ~/.claude/skills` in Terminal. In Finder press **Command + Shift + G** and enter `~/.claude/skills`. Copy the style folders you want from inside the unzipped folder into that directory. Keep each `SKILL.md` inside its own folder. If you already have a folder with the same name, back it up first.
 3. Put a copy of a short talking clip in a fresh project folder as `clip.mp4`. Add a transcript with word-level timestamps as `transcript.json`. If you only have the clip, ask Claude Code to generate the word timings first using a local transcription tool.
 4. Open Claude Code in the project folder. Try one of these prompts.
 
@@ -26,6 +38,8 @@ I gave Claude the same 19-second talking clip three times. Each time I gave it a
 ```text
 /paper-documentary Edit clip.mp4 using transcript.json. Save the result as paper.mp4. Keep the original untouched.
 ```
+
+For the bonus edits, replace the slash command with `/terminal-build`, `/blueprint`, `/comic-book`, `/riso-poster` or `/depth-world` and give each export a different filename.
 
 For a fair comparison, use a separate project folder and a fresh session for each style. That also keeps each edit’s `plan.md` and `score.md` separate.
 
